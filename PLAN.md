@@ -46,13 +46,13 @@ We are building **one cohesive, production-grade platform** that achieves **two 
 - [ ] **Course Details & Video Lesson Player (`/courses/[slug]` & `/learn/[slug]`)**: Full details, instructor academy badge, remaining seats indicator (`seatLimit - enrolledCount`), Enroll & Pay CTA, and gated Video Lesson Player unlocked only for `Paid`/`Approved` enrolled students.
 - [ ] **SaaS Pricing Page (`/pricing`)**: Clear Biddaan-style 4-tier BDT subscription tiers (Essential, Complete, Growth, Scale — Website + LMS + Mobile App add-on) with **2-month money-back guarantee** and SSLCommerz / EPS checkout ready for BD market outreach.
 
-#### 2. Authentication, JWT & RBAC
-- [ ] Email + password registration & login (`bcryptjs` password hashing).
-- [ ] Google Sign-In integration.
-- [ ] Server-issued JWT stored in **HttpOnly, Secure, SameSite Cookie** (documented with security reasoning in `README.md`).
+#### 2. Authentication, Better Auth, JWT & RBAC
+- [ ] Email + password registration & login (`bcryptjs` password hashing) + Forgot/Reset Password OTP.
+- [ ] **Better Auth** (`better-auth` + `@better-auth/mongo-adapter` + `better-auth/react`) for Google OAuth identity verification (using isolated `better_auth_*` collections so zero conflict with Mongoose `users`), seamlessly bridged to our server-issued JWT.
+- [ ] Server-issued JWT stored in **HttpOnly, Secure, SameSite Cookie** (documented with security reasoning in `README.md`) + Bearer token support for Expo mobile.
 - [ ] `verifyToken` middleware on all private routes (also rejects blocked users).
-- [ ] Role-checking middleware (`verifyRole("admin")`, `verifyRole("instructor")`, `verifyRole("student")`).
-- [ ] Frontend route protection with automatic redirect to `/login?redirect=<path>` and redirect back after login.
+- [ ] Role-checking middleware (`verifyRole("admin")`, `verifyRole("instructor")`, `verifyRole("moderator")`, `verifyRole("support")`, `verifyRole("student")`).
+- [ ] Unified `/login` route for all roles + automatic redirect to role dashboard or `/login?redirect=<path>` return flow.
 
 #### 3. CRUD, Listing & Validation
 - [ ] **Courses CRUD**: Public browse/details; Instructor create/update/delete with strict server-side ownership check (`course.instructorId === req.user.id`); Admin view/manage all.
@@ -96,8 +96,7 @@ We are building **one cohesive, production-grade platform** that achieves **two 
 - [ ] Comprehensive `README.md` with: Problem & Solution, Roles & Features, Tech Stack, Live Links, Demo Credentials (all 3 roles), Token Storage location & why, Key Architecture Decision & why.
 
 #### 7. Optional Bonus Enhancements (Time Permitting)
-- [ ] TanStack Query for client caching & state sync.
-- [ ] Downloadable payment receipt / invoice (PDF).
+- [ ] Downloadable payment receipt / invoice (PDF / printable).
 - [ ] Course thumbnail image upload (Cloudinary / ImgBB).
 
 ---

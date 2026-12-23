@@ -44,7 +44,10 @@ Each subfolder is an independent Git repository (do **not** mix their git histor
 
 - **No over-engineering**: Prefer clear, idiomatic, well-typed code over clever abstractions.
 - **Backend ESM Imports**: Both `api.shikhaibd.com` and `webbackend.shikhaibd.com` use `"type": "module"` with `"module": "NodeNext"`. Always include `.js` extensions on relative imports (e.g., `import app from "./app.js";`).
-- **Modular Feature Folders**: Organize backend code by domain under `src/modules/<feature>/` (`*.model.ts`, `*.controller.ts`, `*.routes.ts`, `*.validation.ts`).
+- **Modular Feature Folders & Shared Types**:
+  - Organize backend code by domain under `src/modules/<feature>/` (`*.model.ts`, `*.service.ts`, `*.controller.ts`, `*.routes.ts`, `*.validation.ts`).
+  - Maintain a dedicated **`src/types/`** folder across **all 5 projects** (`api`, `app`, `webbackend`, `webfrontend`, `mobile`) with domain-separated type files (e.g., `common.types.ts`, `auth.types.ts`, `course.types.ts`, `enrollment.types.ts`, `payment.types.ts`, `express.d.ts`).
+- **UI Component Library**: Use **shadcn/ui** (`https://ui.shadcn.com/`) + Tailwind CSS v4 on both Next.js frontends (`app.shikhaibd.com` and `webfrontend.shikhaibd.com`) with our Option A Dark Indigo/Cyan theme.
 - **Validation**: Validate all user inputs on **both** client and server.
 - **Security & Business Rules (Enforced Server-Side)**:
   - Verify JWT on every private endpoint (`verifyToken`).
