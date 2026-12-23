@@ -1,0 +1,24 @@
+# Ignore sub-project repositories (each is managed and pushed as its own Git repo)
+api.shikhaibd.com/
+app.shikhaibd.com/
+mobile.shikhaibd.com/
+webbackend.shikhaibd.com/
+webfrontend.shikhaibd.com/
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+.next/
+.expo/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
