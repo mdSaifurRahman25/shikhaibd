@@ -60,6 +60,7 @@ Each subfolder is an independent Git repository (do **not** mix their git histor
   - **Fast-Loading & Core Web Vitals Optimized**: Use `next/image` with proper `sizes`, `next/font/google`, dynamic imports for heavy client widgets, minimal client JS, and fast API queries — no exceptions.
   - Always handle **loading**, **empty**, and **error** states.
   - **Toast Notifications (`bottom-right`, Zero Layout-Shift)**: Always provide clear `toast.success(...)` and `toast.error(...)` feedback (`react-hot-toast`, positioned `bottom-right`) on every meaningful user interaction (login, logout, signup, OTP sent/verified, password reset, CRUD actions, approvals, settings saves, support tickets). **Do NOT render duplicate inline red/green alert banners above forms** that cause layout shift / vertical shaking — reserve inline UI feedback strictly for field-level validation (e.g., always-visible password strength checklist or red input borders).
+  - **White-Label Infrastructure Privacy**: Never expose third-party backend/infrastructure vendor names (e.g., `Cloudinary`, `Bunny.net`, `Bunny Stream`, `MongoDB`, `Nodemailer`, `Coolify`) in user-facing UI labels, helper text, or API error messages. Always present everything cleanly under **ShikhaiBD** branding.
   - Private routes must redirect unauthenticated users to `/login?redirect=<intended-path>` and return them after login.
   - Reloading any private route in production must never return a 404.
 - **Backend Architecture & Payments (STRICT)**:
