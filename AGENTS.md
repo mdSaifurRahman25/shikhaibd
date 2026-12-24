@@ -59,7 +59,7 @@ Each subfolder is an independent Git repository (do **not** mix their git histor
   - **100% Mobile-Friendly (Mobile-First)** across every web page, dashboard, modal, and table (mobile, tablet, desktop) — no exceptions.
   - **Fast-Loading & Core Web Vitals Optimized**: Use `next/image` with proper `sizes`, `next/font/google`, dynamic imports for heavy client widgets, minimal client JS, and fast API queries — no exceptions.
   - Always handle **loading**, **empty**, and **error** states.
-  - **Toast Notifications (`bottom-right`)**: Always provide clear `toast.success(...)` and `toast.error(...)` feedback (`react-hot-toast`, positioned `bottom-right`) on every meaningful user interaction (login, logout, signup, OTP sent/verified, password reset, CRUD actions, approvals, settings saves, support tickets) so users always get immediate visual confirmation.
+  - **Toast Notifications (`bottom-right`, Zero Layout-Shift)**: Always provide clear `toast.success(...)` and `toast.error(...)` feedback (`react-hot-toast`, positioned `bottom-right`) on every meaningful user interaction (login, logout, signup, OTP sent/verified, password reset, CRUD actions, approvals, settings saves, support tickets). **Do NOT render duplicate inline red/green alert banners above forms** that cause layout shift / vertical shaking — reserve inline UI feedback strictly for field-level validation (e.g., always-visible password strength checklist or red input borders).
   - Private routes must redirect unauthenticated users to `/login?redirect=<intended-path>` and return them after login.
   - Reloading any private route in production must never return a 404.
 - **Backend Architecture & Payments (STRICT)**:
