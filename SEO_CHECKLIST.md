@@ -108,3 +108,9 @@ Add `<script type="application/ld+json">` on relevant public pages:
 - [ ] Set up **Google Analytics 4 (GA4)** for conversion tracking (signups, course enrollments, demo requests).
 - [ ] Set up **Meta Pixel** (for Bangladesh Facebook ad retargeting when launching SaaS marketing).
 - [ ] Monitor 404s, crawl errors, and mobile usability monthly.
+
+---
+
+## 7. Video, Social & Community Marketing Plan
+
+- [ ] Execute the 20 targeted Bangladesh creator/educator video & social post topics in [MARKETING_CONTENT_PLAN.md](./MARKETING_CONTENT_PLAN.md) (Reels/Shorts, YouTube demos, and targeted Facebook Group value posts).
