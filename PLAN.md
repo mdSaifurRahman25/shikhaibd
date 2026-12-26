@@ -144,3 +144,11 @@ After completing the assessment submission, expand the remaining services into t
 3. **Mobile App (`mobile.shikhaibd.com`)**
    - Expo React Native app for students (course video playback, push notifications, offline progress sync).
    - Secure token storage via `expo-secure-store`.
+4. **Multi-Tenant Storefront Template Library (50–100 Switchable Themes — Planned Future Phase)**
+   - **Problem Solved:** Prevents 1,000+ hosted academies from having identical-looking landing pages (Shopify/Teachable-style storefront differentiation).
+   - **Template Marketplace / Selector inside Academy Workspace (`Templates` tab):**
+     - Curated library of **50–100 distinct landing page templates** categorized by niche (Coaching Center, HSC/Admission Batch, Madrasa/Islamic Academy, Tech/Coding Bootcamp, Spoken English, Skill & Freelancing, Minimalist Personal Brand, etc.).
+     - Each template defines its own **Hero layout, Color Palette / Theme Tokens, Typography pairing, Course Card style, Testimonials/FAQ/Instructor Bio sections, and Light/Dark mode variants**.
+     - **1-Click Live Preview & Instant Switching:** Academy owners can preview any template with their real courses & branding, switch anytime without losing courses/students/data, and optionally customize primary accent colors, hero copy, and banner images.
+     - **Tiered Access (Optional Monetization):** Starter templates included on Free/Essential plans, and premium niche templates unlocked on Growth/Scale plans.
+   - **Architecture Note:** Store `academyBrand.templateId` + `academyBrand.themeConfig` (JSON overrides) in `User` model (`api.shikhaibd.com`), and render dynamically via a modular template registry in `app.shikhaibd.com` (`src/components/academy/templates/`).
