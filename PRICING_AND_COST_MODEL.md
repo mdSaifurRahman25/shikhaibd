@@ -67,6 +67,7 @@
 | **+50 GB Video Storage / mo** | **৳350 / mo** | ~৳134 / mo | **62%** |
 | **+1,000 AI Study Tutor Messages** | **৳400** | ~৳120 – ৳180 | **55% – 70%** |
 | **+500 Extra Active Students / mo** | **৳1,000 / mo** | ~৳100 / mo | **90%** |
+| **Branded Android App (Own Play Store App)** | **৳19,990 (One-Time)** *(+ `$25` Google Play Developer account fee paid once by client)* | ~৳0 (GitHub Actions / EAS) | **~98%** |
 | **Enterprise Multi-DRM Add-On** | **৳18,000 / mo** | ৳13,266 (`$99`) | **26%** |
 
 ---
