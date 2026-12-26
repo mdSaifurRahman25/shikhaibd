@@ -47,6 +47,20 @@
 | **Your Est. Real Cost / Month** | ~**৳10 – ৳15** | ~**৳286 – ৳621** | ~**৳720 – ৳1,050** | ~**৳1,700 – ৳2,400** |
 | **Your Gross Profit Margin** | Lead Magnet | **~69% – 85%** | **~75% – 82%** | **~68% – 76%** |
 
+### Dedicated Exam-Only Plan (`Exam Pro` — High-Margin Coaching Tier)
+
+For **BCS, Bank Job, University Admission, SSC & HSC coaching centers** that ONLY want a white-label online MCQ & Model Test portal (zero video bandwidth cost!):
+
+| Metric | **Exam Pro** |
+| :--- | :--- |
+| **Regular Monthly Price** | **৳990 / mo** |
+| **3-Month Intro Offer** | **৳490 / mo** *(50% OFF first 3 months)* |
+| **Yearly Price (2 Months Free)** | **৳9,900 / yr** |
+| **Included Features** | Own `.com` domain, 100% white-label storefront & student portal, **up to 1,000 active examinees**, unlimited MCQ Model Tests, BCS/DU/HSC negative marking (`0 / -0.25 / -0.50`), server-synced timer, anti-cheat tab-switch lock, Academy Merit List leaderboard, and **500 AI Performance Coach feedbacks/mo** |
+| **Natural Upsell** | **Branded Android App (`৳19,990` one-time + `$25` Play Console fee)** — coaching students love taking daily MCQ tests on a dedicated coaching app! |
+| **Your Est. Real Cost / Month** | ~**৳70 – ৳120 / mo** *(pure MongoDB/Redis + light AI text feedback — zero video bandwidth!)* |
+| **Your Gross Profit Margin** | **~88% – 93% Gross Margin** |
+
 ---
 
 ## 3. Marketing & Ad Unit Economics (CAC vs LTV)
