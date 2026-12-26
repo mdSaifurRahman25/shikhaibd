@@ -32,20 +32,20 @@
 
 | Feature | **Free Forever** *(Launchpad)* | **Starter** *(Solo Teacher)* | **Growth** *(Coaching / Academy — Most Popular)* | **Scale** *(Institution / School)* |
 | :--- | :---: | :---: | :---: | :---: |
-| **Regular Monthly Price** | **৳0 / mo** | **৳1,490 / mo** | **৳3,490 / mo** | **৳6,990 / mo** |
-| **3-Month Intro Offer** *(Habit Hook)* | **Always Free** | **৳590 / mo** *(first 3 mos)* | **৳990 / mo** *(first 3 mos)* | **৳2,490 / mo** *(first 3 mos)* |
-| **Yearly Price (2 Months Free)** | — | **৳14,900 / yr** | **৳34,900 / yr** | **৳69,900 / yr** |
+| **Regular Monthly Price** | **৳0 / mo** | **৳1,990 / mo** | **৳3,990 / mo** | **৳6,990 / mo** |
+| **3-Month Intro Offer** *(Habit Hook)* | **Always Free** | **৳790 / mo** *(first 3 mos)* | **৳1,290 / mo** *(first 3 mos)* | **৳2,490 / mo** *(first 3 mos)* |
+| **Yearly Price (2 Months Free)** | — | **৳19,900 / yr** | **৳39,900 / yr** | **৳69,900 / yr** |
 | **Domain** | `xyz.shikhaibd.com` only | **Custom `.com` Domain** | **Custom `.com` Domain** | **Custom `.com` Domain** |
 | **Branding** | `"Powered by ShikhaiBD"` badge (locked) | **100% White-Label** | **100% White-Label** | **100% White-Label** |
 | **Website Templates** | 1 Default Template (locked) | **All 5 SEO Templates** | **All 5 + Homepage Builder** | **All 5 + Priority Custom** |
-| **Max Courses** | **1 Course** | **8 Courses** | **25 Courses** | **Unlimited Courses** |
+| **Max Courses** | **1 Course** | **5 Courses** | **25 Courses** | **Unlimited Courses** |
 | **Max Active Students** | **30 Students** | **250 Students** | **800 Students** | **2,500 Students** |
-| **Video Hosting** | **YouTube / Vimeo Embed Only** *(Upload locked)* | **YouTube / Vimeo Embed** | **Anti-Piracy Video Hosting** (`50 GB` + `300 GB/mo` BW) | **Anti-Piracy Video Hosting** (`200 GB` + `1.5 TB/mo` BW) |
+| **Video Hosting** | **YouTube / Vimeo Embed Only** *(Upload locked)* | **Anti-Piracy Video Hosting** (`20 GB` + `100 GB/mo` BW) | **Anti-Piracy Video Hosting** (`60 GB` + `400 GB/mo` BW) | **Anti-Piracy Video Hosting** (`200 GB` + `1.5 TB/mo` BW) |
 | **AI Study Tutor (Text + Photo)** | **30 msgs / mo** | **300 msgs / mo** | **1,500 msgs / mo** | **5,000 msgs / mo** |
 | **Team / Staff Accounts** | 1 (Owner) | 1 (Owner) | **3 Staff** | **10 Staff** |
 | **SEO Blog, Docs, Lead CRM & Custom SMTP** | Basic | Full SEO Blog & CRM | **Full Suite + Custom SMTP** | **Full Suite + Priority Support** |
-| **Your Est. Real Cost / Month** | ~**৳10 – ৳15** | ~**৳180** | ~**৳650 – ৳950** | ~**৳1,700 – ৳2,400** |
-| **Your Gross Profit Margin** | Lead Magnet | **~88%** | **~73% – 81%** | **~66% – 76%** |
+| **Your Est. Real Cost / Month** | ~**৳10 – ৳15** | ~**৳286 – ৳621** | ~**৳720 – ৳1,050** | ~**৳1,700 – ৳2,400** |
+| **Your Gross Profit Margin** | Lead Magnet | **~69% – 85%** | **~75% – 82%** | **~68% – 76%** |
 
 ---
 
